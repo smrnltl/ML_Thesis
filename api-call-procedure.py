@@ -12,9 +12,9 @@ import requests
 import pandas as pd
 
 headers = {
-    "AccessId": "Test",
-    "ApiKey": "test_key",
-    "ApiSecret": "b15bab187453449b91d77c97123348da",
+    "AccessId": "",
+    "ApiKey": "",
+    "ApiSecret": "",
     "ApiVersion": "1.0",  # required, otherwise the route 404s
 }
 
